@@ -1,1 +1,1 @@
-![test](https://www.google.com/logos/doodles/2021/seasonal-holidays-2021-6753651837109324-6752733080595603-cst.gif)
+![test](https://www.dropbox.com/s/4jtxd12e1b0ggnx/ER-model%20for%20TestGuru.drawio%20%281%29.png?dl=0)
