@@ -1,1 +1,1 @@
-![ER-model](https://docs.google.com/document/d/1KfpH4v-hjEqvafcZF3k_yrqJTrv-u-4CcnXlyDEVePA/edit)
+https://docs.google.com/document/d/1KfpH4v-hjEqvafcZF3k_yrqJTrv-u-4CcnXlyDEVePA/edit?usp=sharing
